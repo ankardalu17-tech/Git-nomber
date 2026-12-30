@@ -12,4 +12,4 @@ Instala Git para que puedas empezar a usar Git
 <img width="686" height="527" alt="Captura de pantalla 2026-12-29 121010" src="https://github.com/user-attachments/assets/d982745a-704a-4ee5-adeb-dcd86a2e12c2" />
 <img width="1032" height="728" alt="Captura de pantalla 2026-12-29 121305" src="https://github.com/user-attachments/assets/07f4b083-1c05-48d2-a81e-bc4f628b542e" />
 <img width="776" height="740" alt="Captura de pantalla 2026-12-29 121343" src="https://github.com/user-attachments/assets/54606a8b-6590-4402-90b1-aeb3c1afe3a6" />
-<img width="611" height="785" alt="Captura de pantalla 2026-12-29 121755" src="https://github.com/user-attachments/assets/723ed11f-5be3-4391-9e4e-c909089df885" />4
+<img width="611" height="785" alt="Captura de pantalla 2026-12-29 121755" src="https://github.com/user-attachments/assets/723ed11f-5be3-4391-9e4e-c909089df885" />
